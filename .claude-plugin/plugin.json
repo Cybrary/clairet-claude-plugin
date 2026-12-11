@@ -1,0 +1,11 @@
+{
+  "name": "clairet",
+  "displayName": "Clairet",
+  "version": "0.1.0",
+  "description": "Check an AI use case against your organization's published AI policy, the AI tools colleagues already use, and your AI learning material.",
+  "author": { "name": "Cybrary", "url": "https://www.clairet.ai" },
+  "homepage": "https://www.clairet.ai",
+  "repository": "https://github.com/Cybrary/clairet-claude-plugin",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.clairet.ai/legal/privacy"
+}
